@@ -44,14 +44,6 @@
 
 ## 📂 Featured Projects
 
-### 🚗 Four-Wheeler Detection Using YOLO
-
-- Developed a real-time vehicle detection system using YOLO.
-- Implemented image preprocessing and object detection.
-- Utilized Python and OpenCV for computer vision.
-
-**Tech Stack:** Python, YOLO, OpenCV
-
 ### 🤖 AI-MultiSense
 
 - Developed a multimodal AI-powered system.
